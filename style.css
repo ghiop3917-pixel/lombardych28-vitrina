@@ -274,6 +274,9 @@ td .btn{min-height:36px;padding:6px 9px}
 .storefront .compare-toggle:hover{background:var(--glass);border-color:var(--muted)}
 .storefront .compare-toggle[aria-pressed="true"]{background:var(--surface);border-color:var(--accent)}
 .storefront .card-actions .compare-toggle{padding:6px;font-size:1rem}
+@media(min-width:960px){
+ .storefront .card-actions :is(.heart,.compare-toggle){justify-self:center;width:min(100%,152px)}
+}
 .compare-content{display:grid;gap:14px}
 .storefront .compare-table{
  --compare-surface:var(--paper);
