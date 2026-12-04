@@ -220,7 +220,6 @@ td .btn{min-height:36px;padding:6px 9px}
 }
 :is(.storefront,.operator) .header-inner{min-height:69px}
 :is(.storefront,.operator) .logo{color:var(--ink);font-size:clamp(1.5rem,6.2vw,1.85rem)}
-.storefront .header .logo{font-family:var(--product-font);font-size:clamp(1.375rem,5.7vw,1.75rem);letter-spacing:-.04em}
 .storefront .header .icon{background:transparent;color:var(--on-dark)}
 .storefront .header .mobile-search{border-radius:50%}
 .storefront .header .mobile-menu{border-radius:11px}
