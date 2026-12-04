@@ -211,7 +211,7 @@ td .btn{min-height:36px;padding:6px 9px}
 .storefront{
  --canvas:#1A1A20;--paper:#26262D;--surface:#32323A;--ink:#F7F7F9;--muted:#C8C8D0;--rule:#4B4B55;
  --accent:#D7D7DF;--accent-hover:#E7E7ED;--on-accent:var(--canvas);--control-line:#74747F;
- --gold:#E0B44C;--gold-hover:#EDCA75;--stock:#39452B;--on-stock:#E2E8C5;
+ --gold:#E0B44C;--gold-hover:#EDCA75;--stock:#37373D;--on-stock:#EDEDF1;
 }
 :is(.storefront,.operator) .header{
  background:color-mix(in srgb,var(--dark-panel) 94%,transparent);border-color:var(--glass-line);
@@ -305,7 +305,7 @@ td .btn{min-height:36px;padding:6px 9px}
 .storefront .card-title{font-size:1.06rem;line-height:1.22}
 .storefront .tag{border:0;border-radius:999px;background:var(--surface);padding:4px 8px;font-size:.96rem}
 .storefront :is(.price,.product-amount,.compare-table tbody tr:first-child td){color:var(--gold);font-variant-numeric:lining-nums tabular-nums}
-.storefront .tag[data-availability="in_stock"]{color:var(--on-stock);background:var(--stock)}
+.storefront .tag[data-availability="in_stock"]{color:var(--on-stock);background:var(--stock);box-shadow:inset 0 0 0 1px #60606A}
 .storefront .split.section:not(.rule-top){padding-block:44px}
 .storefront .footer{background:var(--dark-panel);border-color:var(--glass-line)}
 .storefront .section.rule-top,.storefront .benefits,.storefront .benefits li,.storefront .empty,.storefront .content details{border-color:var(--glass-line)}
