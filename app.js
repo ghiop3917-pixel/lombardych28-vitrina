@@ -99,10 +99,10 @@ function photo(item,small = true,priority = false) {
   const file = small ? thumbnail(item.photos?.[0]) : imageUrl(item.photos?.[0]);
   return `<div class="photo">${file ? `<img src="${e(file)}" alt="${e(item.title || '')}" loading="${priority?'eager':'lazy'}" width="480" height="480">` : icon('image')}</div>`;
 }
-const favoriteLabel = selected => selected ? 'Убрать из избранного' : 'В избранное';
+const favoriteLabel = selected => selected ? 'В избранном' : 'В избранное';
 function heart(item) {
   const selected = collection.favorites.some(x => x.id === item.id);
-  return `<button class="btn heart" type="button" data-heart="${e(item.id)}" aria-pressed="${selected}">${icon('heart')}<span>${favoriteLabel(selected)}</span></button>`;
+  return `<button class="btn heart" type="button" data-heart="${e(item.id)}" aria-pressed="${selected}"${selected ? ' title="Убрать из избранного"' : ''}>${icon('heart')}<span>${favoriteLabel(selected)}</span></button>`;
 }
 const comparisonLabel = selected => selected ? 'В сравнении' : 'Сравнить';
 function compareButton(item) {
@@ -178,6 +178,7 @@ function applyCollection() {
   for (const node of document.querySelectorAll('[data-heart]')) {
     const present = collection.favorites.some(x => x.id === node.dataset.heart);
     node.setAttribute('aria-pressed',String(present));
+    node.title = present ? 'Убрать из избранного' : '';
     node.querySelector('span').textContent = favoriteLabel(present);
   }
 }

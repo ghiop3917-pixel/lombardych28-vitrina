@@ -261,11 +261,14 @@ td .btn{min-height:36px;padding:6px 9px}
 .storefront .section-link:hover{text-decoration:underline}
 .storefront .card{border-radius:20px;border-color:var(--rule)}
 .storefront .card-actions{display:grid;gap:5px;padding:0 8px 8px}
-.storefront .card-actions .heart{padding-inline:6px;font-size:1rem}
-.storefront .heart svg{width:17px;height:17px}
+.storefront .card-actions .heart{justify-self:center}
+.storefront .heart svg{width:15px;height:15px}
 .storefront .compare-toggle{min-height:44px;font-size:1.03rem;gap:5px;border-radius:8px 17px}
 .storefront .compare-toggle svg{width:17px;height:17px}
-.storefront .btn.heart{background:var(--gold);border-color:var(--gold);color:var(--canvas)}
+.storefront .btn.heart{
+ max-width:100%;padding:5px 10px;gap:5px;font-size:.94rem;white-space:nowrap;
+ background:var(--gold);border-color:var(--gold);color:var(--canvas);
+}
 .storefront .btn.heart:hover{background:var(--gold-hover);border-color:var(--gold-hover)}
 .storefront .compare-toggle{background:transparent;border-color:var(--control-line);color:var(--ink)}
 .storefront .compare-toggle:hover{background:var(--glass);border-color:var(--muted)}
