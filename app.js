@@ -132,7 +132,7 @@ function actionIcons() {
     <a class="icon desktop-shortcut" href="/lombardych28-vitrina/кабинет" aria-label="Личный кабинет">${icon('user')}</a>`;
 }
 function chrome() {
-  header.innerHTML = `<div class="wrap header-inner"><a class="logo" href="/lombardych28-vitrina/">ЛОМБАРДЫЧ 28</a>
+  header.innerHTML = `<div class="wrap header-inner"><a class="logo" href="/lombardych28-vitrina/">Ломбардыч 28</a>
     <nav class="nav" aria-label="Основное меню">${navigation()}</nav>
     <div class="header-actions">${actionIcons()}<a class="icon mobile-search" href="/lombardych28-vitrina/поиск" aria-label="Поиск">${icon('search')}</a>
     <a class="contact" href="${tel(config.phone)}">${e(config.phone)}</a>
